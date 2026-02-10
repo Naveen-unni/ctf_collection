@@ -1,0 +1,3 @@
+FLAG     = "flag{flag34_CeA_2W}"
+PASSWORD = "973a"
+ 
