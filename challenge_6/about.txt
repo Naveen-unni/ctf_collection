@@ -1,0 +1,7 @@
+You have obtained an image taken inside a large technology exhibition. The photograph shows a company booth during a professional event attended by industry participants.
+
+Your task is to investigate the image using Open Source Intelligence (OSINT) techniques and determine when this event took place.
+
+🎯 Objective
+
+Find the exact date (or date range) of the event shown in the image.
