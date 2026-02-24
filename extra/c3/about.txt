@@ -1,0 +1,32 @@
+Challenge Description
+
+Title: Hidden Doll
+
+Author: Susie / Pandu
+
+Category: Forensics
+
+Difficulty: Easy
+
+Description:
+
+Matryoshka dolls are famous for hiding smaller dolls inside larger ones.
+This image might look normal at first glance, but appearances can be deceiving.
+Can you uncover what is hidden inside?
+
+Download the file and dig deeper to find the secret.
+
+Flag format: FLAG{XXXXX}
+
+
+Hint 1 (Easy)
+
+Files sometimes contain more data than what you see.
+
+Hint 2 (Medium)
+
+Have you tried looking at readable strings inside the file?
+
+Hint 3 (Helpful)
+
+Linux tools like strings or binwalk may reveal hidden information.
